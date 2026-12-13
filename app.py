@@ -22,7 +22,7 @@ DATA_DIR = APP_DIR / "data"
 STATE_FILE = DATA_DIR / "state.json"           # live setup + progress (not committed)
 MAX_PX = 700                                   # photos are shrunk to this size
 
-st.set_page_config(page_title="CityHunt 導師面板", page_icon="🏙️", layout="wide")
+st.set_page_config(page_title="CityHunt 導師 Display Board", page_icon="🏙️", layout="wide")
 
 
 # ---------------------------------------------------------------- storage
